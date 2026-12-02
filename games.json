@@ -51,8 +51,22 @@
   },
    {
     "title": "One night at Sheepy's",
-    "description": "API fueled ghost tried to kill you",
+    "description": "Flash at the correct door",
     "path": "games/ONAS/index.html"
+  },
+  {
+    "title": "Wizard Duel",
+    "description": "Credit: Mr. Grant",
+    "path": "games/Cool stuff/wizard-duel.html"
+  },
+  {
+    "title": "Horse Race",
+    "description": "Credit: Mr. Grant",
+ "path": "games/Cool stuff/horse-race.html"  },
+  {
+    "title": "Horror Escape",
+    "description": "Credit: Mr. Grant",
+    "path": "games/Cool stuff/escape-room.html"
   },
   {
     "title": "Compiler: NOT A GAME",
